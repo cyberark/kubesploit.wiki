@@ -1,0 +1,1 @@
+Allows to run bash commands within the container from the server
